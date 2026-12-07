@@ -2,8 +2,9 @@
 
 ## **Overall Progress:** 0% (0/176)
 
-### 01. Introduction to System Design (1/2)
+### 01. Introduction to System Design (2/2)
 - What is System Design
+- Design Concept
 ### 02. Core Concepts (0/8)
 ### 03. Networking (0/8)
 ### 04. Load Balancing (0/5)
