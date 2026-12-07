@@ -26,7 +26,7 @@
 - How the system behave as traffic and data grows?
 
 
-## Requirements
+## 3. Requirements
 #### For the photo-sharing app
 ### Functional requirements: what a system should do
 - Upload photos
@@ -126,4 +126,12 @@
 
 #### A good system design meets the current requirements, while still leaving room for scaling as requirements grow
 
-## 8.  Why should we learn System Design
+## 8.  Why learn System Design
+
+##### We make system design decision when building a software
+Ex: The like feature
+- Caching: Should the like count be cached?
+- Synchronous or Asynchronous: should the update happen in the request, or push to a queue in the background?
+- Traffic spikes: What happens if traffic suddenly spike?
+
+#### Each decision comes with its trade-off. Understanding what, when and why we use a building blocks help
